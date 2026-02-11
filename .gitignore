@@ -1,0 +1,17 @@
+# Claude Code internal files
+.credentials.json
+cache/
+debug/
+file-history/
+history.jsonl
+paste-cache/
+plans/
+plugins/
+projects/
+settings.json
+settings.local.json
+shell-snapshots/
+stats-cache.json
+statsig/
+tasks/
+todos/
